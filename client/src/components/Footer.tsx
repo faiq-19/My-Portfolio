@@ -11,7 +11,7 @@ export default function Footer() {
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="text-center md:text-left">
               <p className="text-sm text-muted-foreground">
-                © {currentYear} Associate Software Engineer at NextKodes. All rights reserved.
+                © {currentYear} Muhammad Faiq. All rights reserved.
               </p>
             </div>
 
@@ -22,7 +22,7 @@ export default function Footer() {
                 asChild
                 data-testid="footer-link-github"
               >
-                <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+                <a href="https://github.com/faiq-19" target="_blank" rel="noopener noreferrer">
                   <Github className="h-5 w-5" />
                 </a>
               </Button>
@@ -32,7 +32,7 @@ export default function Footer() {
                 asChild
                 data-testid="footer-link-linkedin"
               >
-                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+                <a href="https://linkedin.com/in/muhammad-faiq-2461a9247" target="_blank" rel="noopener noreferrer">
                   <Linkedin className="h-5 w-5" />
                 </a>
               </Button>
@@ -42,7 +42,7 @@ export default function Footer() {
                 asChild
                 data-testid="footer-link-email"
               >
-                <a href="mailto:contact@example.com">
+                <a href="mailto:muhammad.faiq.3.2004@gmail.com">
                   <Mail className="h-5 w-5" />
                 </a>
               </Button>

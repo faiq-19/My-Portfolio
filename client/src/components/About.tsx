@@ -31,18 +31,20 @@ export default function About() {
           <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
             <div className="space-y-6">
               <p className="text-lg text-foreground">
-                I'm an Associate Software Engineer at NextKodes, where I contribute to building 
-                innovative web applications that solve real-world problems. My journey in software 
-                development is driven by a passion for creating elegant, user-centric solutions.
+                I'm Muhammad Faiq, an Associate Software Engineer at Nextcodes and a recent Computer Science 
+                graduate from FAST NUCES, Pakistan. I specialize in building AI-powered applications and 
+                automating complex workflows using modern web technologies.
               </p>
               <p className="text-lg text-muted-foreground">
-                With a strong foundation in modern web technologies, I specialize in full-stack 
-                development, focusing on creating responsive, performant applications. I believe 
-                in writing clean, maintainable code and following industry best practices.
+                At Nextcodes, I've developed AI-powered chatbot APIs using OpenAI LLMs, built automated 
+                customer feedback systems with Next.js and Twilio, and worked in Agile environments to 
+                deliver production-ready features. I'm passionate about full-stack development, AI integration, 
+                and creating impactful solutions.
               </p>
               <p className="text-lg text-muted-foreground">
-                When I'm not coding, I'm exploring new frameworks, contributing to open-source 
-                projects, or learning about emerging technologies in the software development landscape.
+                Beyond my role as a software engineer, I also teach Visual Programming and Unity Game 
+                Development at Algorithmics, helping students develop problem-solving skills and build 
+                interactive projects.
               </p>
             </div>
 

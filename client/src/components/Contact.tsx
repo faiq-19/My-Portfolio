@@ -7,20 +7,20 @@ export default function Contact() {
     {
       icon: Mail,
       title: "Email",
-      value: "contact@example.com",
-      href: "mailto:contact@example.com"
+      value: "muhammad.faiq.3.2004@gmail.com",
+      href: "mailto:muhammad.faiq.3.2004@gmail.com"
     },
     {
       icon: Github,
       title: "GitHub",
-      value: "github.com/username",
-      href: "https://github.com"
+      value: "github.com/faiq-19",
+      href: "https://github.com/faiq-19"
     },
     {
       icon: Linkedin,
       title: "LinkedIn",
-      value: "linkedin.com/in/username",
-      href: "https://linkedin.com"
+      value: "linkedin.com/in/muhammad-faiq-2461a9247",
+      href: "https://linkedin.com/in/muhammad-faiq-2461a9247"
     }
   ];
 
@@ -78,7 +78,7 @@ export default function Contact() {
                 asChild
                 data-testid="button-send-email"
               >
-                <a href="mailto:contact@example.com">
+                <a href="mailto:muhammad.faiq.3.2004@gmail.com">
                   <Mail className="h-5 w-5 mr-2" />
                   Send Email
                 </a>

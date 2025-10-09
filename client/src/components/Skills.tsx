@@ -2,27 +2,26 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Code2, Database, Wrench, Cloud } from "lucide-react";
 
-//todo: remove mock functionality
 const skillCategories = [
   {
-    title: "Frontend",
+    title: "Languages",
     icon: Code2,
-    skills: ["React", "TypeScript", "Next.js", "Tailwind CSS", "HTML/CSS", "JavaScript"]
+    skills: ["C", "C++", "C#", "Python", "JavaScript", "Java", "Ruby"]
   },
   {
-    title: "Backend",
+    title: "Frameworks & Web",
     icon: Database,
-    skills: ["Node.js", "Express", "PostgreSQL", "MongoDB", "REST APIs", "GraphQL"]
+    skills: ["ASP.NET", "ReactJS", "Next.js", "Django", "Ruby on Rails"]
   },
   {
-    title: "Tools & Technologies",
+    title: "AI & Automation",
     icon: Wrench,
-    skills: ["Git", "Docker", "Webpack", "Jest", "CI/CD", "Linux"]
+    skills: ["OpenAI API", "Twilio", "Vapi", "n8n Workflows", "Selenium", "TensorFlow"]
   },
   {
-    title: "Cloud & DevOps",
+    title: "Database & Tools",
     icon: Cloud,
-    skills: ["AWS", "Vercel", "Netlify", "Firebase", "GitHub Actions"]
+    skills: ["MySQL", "SQL Server", "LaTeX", "Photoshop", "Illustrator"]
   }
 ];
 

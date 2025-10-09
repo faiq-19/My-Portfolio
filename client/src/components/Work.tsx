@@ -2,20 +2,32 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge";
 import { Briefcase, Calendar } from "lucide-react";
 
-//todo: remove mock functionality
 const experiences = [
   {
-    company: "NextKodes",
+    company: "Nextcodes",
     role: "Associate Software Engineer",
-    period: "2023 - Present",
-    description: "Contributing to the development of enterprise-level web applications and microservices architecture.",
+    period: "Jun 2025 - Present",
+    description: "Building AI-powered applications and automated workflows in an Agile environment.",
     achievements: [
-      "Developed and maintained full-stack features using React and Node.js",
-      "Collaborated with cross-functional teams to deliver high-quality software",
-      "Participated in code reviews and improved team coding standards",
-      "Optimized application performance, reducing load times by 40%"
+      "Built AI-powered chatbot API (Carity) using OpenAI LLMs with query decomposition, tool calls, multi-modal outputs, and confidence-based filtering",
+      "Developed CXB Auto with Next.js, Twilio, and Vapi; automated customer feedback calls via AI and generated quarterly dealer reports",
+      "Automated complex workflows using n8n for seamless integration and process optimization",
+      "Collaborated with product managers and team members to deliver production-ready features"
     ],
-    technologies: ["React", "Node.js", "TypeScript", "PostgreSQL", "AWS"]
+    technologies: ["Next.js", "OpenAI API", "Twilio", "Vapi", "n8n", "ReactJS"]
+  },
+  {
+    company: "Algorithmics",
+    role: "Programming & Unity Instructor",
+    period: "Mar 2024 - Present",
+    description: "Teaching Visual Programming and Unity Game Development with emphasis on problem-solving and interactive learning.",
+    achievements: [
+      "Taught C# programming and Unity game development fundamentals",
+      "Designed interactive project-based curriculum emphasizing game mechanics",
+      "Mentored students in problem-solving and software development best practices",
+      "Created engaging learning experiences for students of various skill levels"
+    ],
+    technologies: ["C#", "Unity", "Visual Programming"]
   }
 ];
 

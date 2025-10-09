@@ -3,47 +3,39 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { ExternalLink, Github } from "lucide-react";
 
-//todo: remove mock functionality
 const projects = [
   {
-    title: "E-Commerce Platform",
-    description: "A full-stack e-commerce solution with product management, cart functionality, and secure checkout process.",
-    technologies: ["React", "Node.js", "PostgreSQL", "Stripe"],
+    title: "Wordless Spy",
+    description: "Multiplayer spy game with real-time rooms and OpenAI-powered word generation. Game logic entirely automated via n8n workflows.",
+    technologies: ["Ruby on Rails", "OpenAI API", "n8n"],
     liveUrl: "#",
     githubUrl: "#"
   },
   {
-    title: "Task Management App",
-    description: "Collaborative task management tool with real-time updates, team collaboration, and progress tracking.",
-    technologies: ["TypeScript", "Express", "WebSocket", "MongoDB"],
+    title: "HR Management System",
+    description: "Final year project for Sindh Emergency Rescue Service (1122) managing payroll, attendance, and employee data with AI-powered chatbot and resume parsing.",
+    technologies: ["ASP.NET", "ReactJS", "SQL"],
     liveUrl: "#",
     githubUrl: "#"
   },
   {
-    title: "Portfolio Generator",
-    description: "Dynamic portfolio website generator with customizable themes and responsive design templates.",
-    technologies: ["Next.js", "Tailwind CSS", "Vercel"],
+    title: "Automation Testing Framework",
+    description: "Selenium-based automation testing framework to validate website features efficiently with comprehensive test coverage.",
+    technologies: ["Selenium", "C#"],
     liveUrl: "#",
     githubUrl: "#"
   },
   {
-    title: "Weather Dashboard",
-    description: "Real-time weather tracking application with location-based forecasts and interactive visualizations.",
-    technologies: ["React", "Chart.js", "OpenWeather API"],
+    title: "Voice Recognition System",
+    description: "Voice-activated task execution system built with machine learning for natural language processing and command recognition.",
+    technologies: ["Python", "TensorFlow"],
     liveUrl: "#",
     githubUrl: "#"
   },
   {
-    title: "Blog CMS",
-    description: "Content management system for blogging with markdown support, SEO optimization, and analytics.",
-    technologies: ["React", "Firebase", "Markdown"],
-    liveUrl: "#",
-    githubUrl: "#"
-  },
-  {
-    title: "Chat Application",
-    description: "Real-time messaging platform with group chats, file sharing, and end-to-end encryption.",
-    technologies: ["Socket.io", "Node.js", "Redis"],
+    title: "Portfolio Management System",
+    description: "Database-driven application to manage and track user portfolios with comprehensive data analysis and reporting.",
+    technologies: ["MySQL", "Django"],
     liveUrl: "#",
     githubUrl: "#"
   }

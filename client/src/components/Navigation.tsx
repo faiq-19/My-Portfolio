@@ -59,7 +59,7 @@ export default function Navigation() {
             className="text-xl font-bold hover-elevate px-2 py-1 rounded-md"
             data-testid="button-logo"
           >
-            Portfolio
+            Muhammad Faiq
           </button>
 
           <div className="hidden md:flex items-center gap-1">

@@ -15,16 +15,16 @@ export default function Hero() {
         <div className="max-w-4xl mx-auto text-center space-y-8">
           <div className="space-y-4">
             <h1 className="text-6xl lg:text-7xl font-bold tracking-tight">
-              Associate Software Engineer
+              Muhammad Faiq
             </h1>
             <p className="text-2xl lg:text-3xl text-muted-foreground">
-              Building elegant solutions at <span className="text-primary font-semibold">NextKodes</span>
+              Associate Software Engineer at <span className="text-primary font-semibold">Nextcodes</span>
             </p>
           </div>
 
           <p className="text-lg lg:text-xl text-muted-foreground max-w-2xl mx-auto">
-            Passionate about creating innovative web applications with modern technologies. 
-            Focused on clean code, user experience, and continuous learning.
+            Computer Science graduate skilled in Full-Stack Development, AI integration, and workflow automation.
+            Passionate about building impactful applications using modern web technologies and cloud-based solutions.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4">
@@ -52,7 +52,7 @@ export default function Hero() {
               asChild
               data-testid="link-github"
             >
-              <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+              <a href="https://github.com/faiq-19" target="_blank" rel="noopener noreferrer">
                 <Github className="h-5 w-5" />
               </a>
             </Button>
@@ -62,7 +62,7 @@ export default function Hero() {
               asChild
               data-testid="link-linkedin"
             >
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+              <a href="https://linkedin.com/in/muhammad-faiq-2461a9247" target="_blank" rel="noopener noreferrer">
                 <Linkedin className="h-5 w-5" />
               </a>
             </Button>
@@ -72,7 +72,7 @@ export default function Hero() {
               asChild
               data-testid="link-email"
             >
-              <a href="mailto:contact@example.com">
+              <a href="mailto:muhammad.faiq.3.2004@gmail.com">
                 <Mail className="h-5 w-5" />
               </a>
             </Button>
