@@ -39,7 +39,7 @@ export default function Contact() {
 
           <div className="grid md:grid-cols-3 gap-6 mb-12">
             {contactMethods.map((method, index) => (
-              <Card key={index} className="hover-elevate" data-testid={`card-contact-${index}`}>
+              <Card key={index} className="hover-elevate transition-all duration-300 hover:scale-105" data-testid={`card-contact-${index}`}>
                 <CardHeader>
                   <method.icon className="h-8 w-8 text-primary mb-2" />
                   <CardTitle className="text-lg">{method.title}</CardTitle>
@@ -64,9 +64,11 @@ export default function Contact() {
             ))}
           </div>
 
-          <Card className="hover-elevate">
+          <Card className="hover-elevate transition-all duration-300 hover:shadow-xl bg-gradient-to-br from-card to-primary/5">
             <CardHeader className="text-center">
-              <MessageSquare className="h-12 w-12 text-primary mx-auto mb-4" />
+              <div className="rounded-full bg-primary/10 w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                <MessageSquare className="h-10 w-10 text-primary" />
+              </div>
               <CardTitle>Let's Collaborate</CardTitle>
               <CardDescription>
                 Whether you have a question or just want to say hi, I'll try my best to get back to you!

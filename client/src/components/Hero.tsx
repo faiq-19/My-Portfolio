@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
-import { ArrowDown, Github, Linkedin, Mail } from "lucide-react";
+import { ArrowDown, Github, Linkedin, Mail, Gamepad2, Code2, Sparkles } from "lucide-react";
+import ParticleBackground from "./ParticleBackground";
 
 export default function Hero() {
   const scrollToSection = (id: string) => {
@@ -9,7 +10,17 @@ export default function Hero() {
 
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-background via-background to-primary/5">
-      <div className="absolute inset-0 bg-grid-pattern opacity-5"></div>
+      <ParticleBackground />
+      
+      <div className="absolute top-20 left-10 opacity-10 animate-pulse">
+        <Gamepad2 className="h-32 w-32 text-primary" />
+      </div>
+      <div className="absolute bottom-20 right-10 opacity-10 animate-pulse delay-1000">
+        <Code2 className="h-32 w-32 text-primary" />
+      </div>
+      <div className="absolute top-1/3 right-1/4 opacity-10">
+        <Sparkles className="h-24 w-24 text-primary animate-spin" style={{ animationDuration: '8s' }} />
+      </div>
       
       <div className="container mx-auto px-6 py-20 relative z-10">
         <div className="max-w-4xl mx-auto text-center space-y-8">

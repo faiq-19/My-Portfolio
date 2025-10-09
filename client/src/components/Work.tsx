@@ -42,7 +42,7 @@ export default function Work() {
 
           <div className="space-y-8">
             {experiences.map((experience, index) => (
-              <Card key={index} className="hover-elevate" data-testid={`card-experience-${index}`}>
+              <Card key={index} className="hover-elevate transition-all duration-300 hover:shadow-xl border-l-4 border-l-primary" data-testid={`card-experience-${index}`}>
                 <CardHeader>
                   <div className="flex flex-wrap items-start justify-between gap-4">
                     <div className="space-y-2">

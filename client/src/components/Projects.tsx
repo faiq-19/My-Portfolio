@@ -52,8 +52,9 @@ export default function Projects() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {projects.map((project, index) => (
-              <Card key={index} className="flex flex-col hover-elevate" data-testid={`card-project-${index}`}>
+              <Card key={index} className="flex flex-col hover-elevate transition-all duration-300 hover:scale-105 hover:shadow-lg" data-testid={`card-project-${index}`}>
                 <CardHeader>
+                  <div className="h-2 w-16 bg-gradient-to-r from-primary to-purple-500 rounded-full mb-4"></div>
                   <CardTitle className="text-xl">{project.title}</CardTitle>
                   <CardDescription className="line-clamp-2">
                     {project.description}
