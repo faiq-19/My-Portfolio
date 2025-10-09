@@ -54,12 +54,57 @@ export default function About() {
             </div>
 
             <div className="relative">
-              <div className="aspect-square rounded-xl bg-gradient-to-br from-primary/20 via-purple-500/10 to-primary/5 flex items-center justify-center relative overflow-hidden">
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <Gamepad2 className="h-24 w-24 text-primary/30 absolute top-8 left-8 rotate-12" />
-                  <Code2 className="h-32 w-32 text-primary z-10" />
-                  <Lightbulb className="h-20 w-20 text-primary/30 absolute bottom-8 right-8 -rotate-12" />
+              <div className="aspect-square rounded-xl bg-gradient-to-br from-primary/20 via-purple-500/10 to-primary/5 p-8 relative overflow-hidden border-2 border-primary/20">
+                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-primary via-purple-500 to-primary"></div>
+                
+                <div className="space-y-6 h-full flex flex-col justify-between">
+                  <div>
+                    <h3 className="text-2xl font-bold mb-2 flex items-center gap-2">
+                      <Code2 className="h-6 w-6 text-primary" />
+                      Profile Stats
+                    </h3>
+                    <div className="h-0.5 w-12 bg-primary rounded-full"></div>
+                  </div>
+
+                  <div className="space-y-4 flex-1 flex flex-col justify-center">
+                    <div className="flex items-center justify-between">
+                      <span className="text-muted-foreground">Experience</span>
+                      <span className="font-bold text-primary">2+ Years</span>
+                    </div>
+                    <div className="h-2 bg-muted rounded-full overflow-hidden">
+                      <div className="h-full w-[85%] bg-gradient-to-r from-primary to-purple-500 rounded-full"></div>
+                    </div>
+
+                    <div className="flex items-center justify-between">
+                      <span className="text-muted-foreground">Projects Completed</span>
+                      <span className="font-bold text-primary">5+</span>
+                    </div>
+                    <div className="h-2 bg-muted rounded-full overflow-hidden">
+                      <div className="h-full w-[90%] bg-gradient-to-r from-primary to-purple-500 rounded-full"></div>
+                    </div>
+
+                    <div className="flex items-center justify-between">
+                      <span className="text-muted-foreground">Technologies</span>
+                      <span className="font-bold text-primary">15+</span>
+                    </div>
+                    <div className="h-2 bg-muted rounded-full overflow-hidden">
+                      <div className="h-full w-[95%] bg-gradient-to-r from-primary to-purple-500 rounded-full"></div>
+                    </div>
+                  </div>
+
+                  <div className="grid grid-cols-2 gap-4 pt-4 border-t border-primary/20">
+                    <div className="text-center">
+                      <div className="text-2xl font-bold text-primary">B.Sc.</div>
+                      <div className="text-xs text-muted-foreground">Computer Science</div>
+                    </div>
+                    <div className="text-center">
+                      <div className="text-2xl font-bold text-primary">FAST</div>
+                      <div className="text-xs text-muted-foreground">NUCES</div>
+                    </div>
+                  </div>
                 </div>
+
+                <Gamepad2 className="h-16 w-16 text-primary/5 absolute -bottom-2 -right-2" />
               </div>
             </div>
           </div>
