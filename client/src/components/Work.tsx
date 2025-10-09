@@ -4,7 +4,7 @@ import { Briefcase, Calendar } from "lucide-react";
 
 const experiences = [
   {
-    company: "Nextcodes",
+    company: "NextKodes",
     role: "Associate Software Engineer",
     period: "Jun 2025 - Present",
     description: "Building AI-powered applications and automated workflows in an Agile environment.",

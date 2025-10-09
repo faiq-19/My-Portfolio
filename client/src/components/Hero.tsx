@@ -29,7 +29,7 @@ export default function Hero() {
               Muhammad Faiq
             </h1>
             <p className="text-2xl lg:text-3xl text-muted-foreground">
-              Associate Software Engineer at <span className="text-primary font-semibold">Nextcodes</span>
+              Associate Software Engineer at <span className="text-primary font-semibold">NextKodes</span>
             </p>
           </div>
 
