@@ -1,0 +1,26 @@
+# Muhammad Faiq
+
+> Full stack engineer focused on AI and backend systems, based in Karachi, Pakistan. Open to new roles.
+
+## Work
+- Full Stack Software Engineer, AI & Backend Systems at Nextcodes (June 2024 to present)
+- Programming & Unity Instructor at Algorithmics (March 2024 to October 2026)
+
+## Highlights
+- Cut LLM serving cost by 70% for a RAG platform with 1,000+ active users
+- Event pipeline routing 2,500+ Google Business Profile reviews a day for 1,000+ dealerships
+- Real-time voice agent with 400 ms end-to-end latency; outbound calling handling 100+ calls a day
+
+## Projects
+- [Creamy Creations](https://github.com/faiq-19/creamy-creations): Next.js and Supabase bakery storefront and admin
+- [Truckload Rate Forecasting](https://github.com/faiq-19/truckload-rate-forecasting): freight pricing model, $102 MAE
+- [Vapi Patient Registration](https://github.com/faiq-19/vapi-patient-registration): voice agent with Next.js API and Supabase
+
+## Education
+- B.Sc. Computer Science, FAST-NUCES Karachi, March 2025
+
+## Contact
+- Email: muhammad.faiq.3.2004@gmail.com
+- GitHub: https://github.com/faiq-19
+- LinkedIn: https://www.linkedin.com/in/muhammad-faiq-2461a9247
+- Resume: /Muhammad_Faiq_Resume.pdf

@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Palette: warm paper + ink, orange accent (matches the LinkedIn photo), deep teal complement.
+   Change the orange here and everything follows. */
+/* Palette taken from the LinkedIn photo: gold background (#D8961F) and rust shirt (#A34B1B),
+   on warm paper and ink, with deep teal as the cool complement. Change colors here only. */
+:root {
+  --paper: 255 251 246;     /* #FFFBF6 */
+  --ink: 28 25 23;          /* #1C1917 */
+  --muted: 87 83 78;        /* #57534E */
+  --line: 233 225 214;      /* #E9E1D6 */
+  --line-strong: 189 178 165;
+  --fill: 216 150 31;       /* #D8961F photo gold, fills only */
+  --on-fill: 28 25 23;
+  --accent: 163 75 27;      /* #A34B1B shirt rust, text-safe 5.7:1 */
+  --tint: 254 243 199;      /* #FEF3C7 */
+  --deep: 124 45 18;        /* #7C2D12 */
+  --teal: 14 94 111;        /* #0E5E6F */
+  --btn: 163 75 27;
+  --on-btn: 255 255 255;
+  --hatch: rgba(28, 25, 23, 0.06);
+  --g0: 233 225 214; --g1: 253 231 176; --g2: 242 196 107; --g3: 216 150 31; --g4: 163 75 27;
+}
+.dark {
+  --paper: 20 17 15;
+  --ink: 245 239 232;
+  --muted: 168 162 158;
+  --line: 46 40 35;
+  --line-strong: 87 80 74;
+  --fill: 242 181 68;       /* #F2B544 */
+  --on-fill: 20 17 15;
+  --accent: 242 181 68;
+  --tint: 66 32 6;
+  --deep: 253 230 138;
+  --teal: 94 184 199;
+  --btn: 242 181 68;
+  --on-btn: 20 17 15;
+  --hatch: rgba(255, 255, 255, 0.05);
+  --g0: 46 40 35; --g1: 74 52 16; --g2: 138 94 20; --g3: 216 150 31; --g4: 242 181 68;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  @apply bg-paper text-ink font-sans antialiased;
+  background-image: repeating-linear-gradient(135deg, var(--hatch) 0 1px, transparent 1px 9px);
+}
+.label { @apply font-mono text-xs font-medium uppercase tracking-widest text-muted; }
+.box-icon { @apply flex h-7 w-7 shrink-0 items-center justify-center border border-strong; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise 0.7s ease-out both; }
+@keyframes draw { from { stroke-dashoffset: 400; } to { stroke-dashoffset: 0; } }
+.draw { stroke-dasharray: 400; animation: draw 1.6s ease-out both; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .rise, .draw { animation: none; }
+}
